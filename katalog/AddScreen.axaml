@@ -1,0 +1,22 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="katalog.AddScreen">
+    <StackPanel Margin="24" Spacing="12">
+        <TextBlock Text="Dodaj pozycję"
+                   FontSize="28"
+                   Margin="0,0,0,8"/>
+        <TextBlock Text="Tytuł"/>
+        <TextBox Name="TitleBox"/>
+        <TextBlock Text="Rok wydania"/>
+        <TextBox Name="YearBox"/>
+        <TextBlock Text="Ocena"/>
+        <TextBox Name="RatingBox"/>
+        <TextBlock Name="MessageText"/>
+        <StackPanel Orientation="Horizontal" Spacing="12">
+            <Button Content="Zapisz"
+                    Click="OnSaveClick"/>
+            <Button Content="Wróć do listy"
+                    Click="OnBackClick"/>
+        </StackPanel>
+    </StackPanel>
+</UserControl>

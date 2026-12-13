@@ -1,0 +1,29 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="katalog.ListScreen">
+    <Grid RowDefinitions="Auto,* ,Auto" Margin="24">
+        <TextBlock Grid.Row="0"
+                   Text="Lista pozycji"
+                   FontSize="28"
+                   Margin="0,0,0,16"/>
+
+        <ListBox Grid.Row="1"
+                 Name="PositionList"
+                 SelectionMode="Single"/>
+
+        <StackPanel Grid.Row="2"
+                    Orientation="Horizontal"
+                    Spacing="12"
+                    Margin="0,16,0,0">
+            <Button Content="Szczegóły"
+                    Click="OnDetailsClick"/>
+            <Button Content="Dodaj pozycję"
+                    Click="OnAddClick"/>
+            <Button Name="CountButton"
+                    Content="Policz"
+                    Click="OnCountClick"/>
+            <TextBlock Name="CountText"
+                       VerticalAlignment="Center"/>
+        </StackPanel>
+    </Grid>
+</UserControl>
